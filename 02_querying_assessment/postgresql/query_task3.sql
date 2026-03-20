@@ -19,4 +19,14 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- ผมยอมรับตรงนี้ว่าข้อนี้ใช้AI ค่อนข้างเยอะเพราะงง เลยต้องมานั่งศึกษาคำตอบเพื่อทำความเข้าใจ
+-- || ' ' || = "ชื่อ" ติดกับ "นามสกุล",ตั้งชื่อให้ คอลัมน์ใหม่ว่าFull name,สั่งให้เครื่อง "นับจำนวน"ว่าพนักงานคนนี้มีชื่อโผล่ในใบเสร็จกี่ใบ
+-- เก็บข้อมูลที่ Staff ก่อน
+-- เชื่อม Staff เข้ากับ orders โดยให้เชื่อมด้วยรหัสพนักงานที่ตรงกัน
+-- จัดกลุ่มตามรายชื่อคน,และบอกว่าให้นับแยกตามใคร สรุปเป็นการนำข้อมูลทั้งหมดแยกเป็นกองๆตามชื่อพนักงานแต่ละคน
+-- เรียงผลลัพธ์จากมากไปน้อย
+SELECT Staff.first_name || ' ' || Staff.last_name AS full_name, COUNT(*)
+FROM Staff
+JOIN orders ON Staff.staff_id = orders.staff_id
+GROUP BY Staff.first_name, Staff.last_name
+ORDER BY COUNT(*) DESC;

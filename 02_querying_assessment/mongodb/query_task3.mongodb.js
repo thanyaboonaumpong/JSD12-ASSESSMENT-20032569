@@ -17,4 +17,7 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+// // เข้าไปในบ้าน chrome-burger-db
+//  เข้าไปในห้อง getCollection ที่ชื่อ ingredients - > หารายชื่อ "สต๊อก" ตั้งแต่100ขึ้นไป  โดยใช้ $gte คือเอามากกว่ารวมถึงเลขตั้งต้น
+use("chrome-burger-db");
+db.getCollection("ingredients").find({stock_level: {$gte : 100}});

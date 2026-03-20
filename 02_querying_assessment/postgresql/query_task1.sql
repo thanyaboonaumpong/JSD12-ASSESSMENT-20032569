@@ -17,4 +17,11 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- เลือก field ที่อยากเห็นก็คือ name และ price
+-- หยิบข้อมูลจาก menu_items
+-- หยิบข้อมูลประเภท category โดยเอาสินค้าที่ categoryเป็น Sideเท่านั้น
+
+
+SELECT name, price
+FROM MenuItems
+WHERE category = 'Side';

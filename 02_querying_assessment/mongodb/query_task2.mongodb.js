@@ -18,4 +18,23 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+//เข้า คลังข้อมูลchrome-burger-db
+//  ไปในห้องที่ชื่อ "orders" ค้นหาลึกเข้าไปในห้องstaffที่ซ้อน
+//      ชื่อจริงของstaff ที่ชื่อ "Jane"
+//        นามสกุลของstaff ที่ชื่อ "Doe"
+//          เปิดการใช้งาน(1)วันเวลาที่สั่งของ
+//          เปิดการใช้งาน(1)วันเวลาที่สั่งของ
+//          เปิดการใช้งาน(1)ราคารวม
+//          ไม่ใช้งานรหัส
+
+use("chrome-burger-db");
+db.getCollection("orders").find(
+    {
+	"staff.first_name" : "Jane",
+	"staff.last_name": "Doe"
+},
+    {   order_date: 1,
+        total_price : 1,
+        _id: 0
+    }
+);

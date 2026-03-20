@@ -17,4 +17,9 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+// เข้าไปในบ้าน chrome-burger-db
+//  เข้าไปในห้อง getCollection ที่ชื่อ menu_items - > หา "ราคา" ที่ "น้อยกว่า10" โดยใช้ $lt
+
+
+use("chrome-burger-db");
+db.getCollection("menu_items").find({ price: {$lt : 10} });

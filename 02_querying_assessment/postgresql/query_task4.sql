@@ -17,4 +17,11 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- เลือก field ที่อยากเห็นก็คือ name
+-- หยิบข้อมูลจาก Ingredients
+-- เชื่อม ingredients เข้ากับ supplier โดยให้เชื่อมด้วยรหัสพนักงานที่ตรงกัน
+-- หยิบข้อมูลประเภท suppliersโดยชื่อเป็น Freshest Farm Produce เท่านั้น
+SELECT ingredients.name
+FROM ingredients
+JOIN suppliers ON ingredients.supplier_id = suppliers.supplier_id
+WHERE suppliers.name = 'Freshest Farm Produce';

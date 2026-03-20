@@ -17,4 +17,9 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- เลือก field ที่อยากเห็นก็คือ first_name และ last_name
+-- หยิบข้อมูลจาก Staff
+-- หยิบข้อมูลประเภท role โดยเอาเฉพาะคนที่มีตำแหน่ง Cook เท่านั้น
+SELECT first_name, last_name
+FROM   Staff
+WHERE  role = 'Cook';
